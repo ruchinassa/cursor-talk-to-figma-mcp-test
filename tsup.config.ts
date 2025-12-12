@@ -3,7 +3,7 @@ import { defineConfig } from 'tsup';
 export default defineConfig({
   entry: ['src/talk_to_figma_mcp/server.ts'],
   format: ['cjs', 'esm'],
-  dts: true,
+  dts: false, // Temporarily disable DTS generation to fix hanging issue
   clean: true,
   outDir: 'dist',
   target: 'node18',

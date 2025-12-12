@@ -4,6 +4,12 @@ This project implements a Model Context Protocol (MCP) integration between Curso
 
 https://github.com/user-attachments/assets/129a14d2-ed73-470f-9a4c-2240b2a4885c
 
+## 📚 Documentation
+
+- **[QUICKSTART.md](./QUICKSTART.md)** - Get started in 3 steps! Send your first command to Figma
+- **[USAGE_GUIDE.md](./USAGE_GUIDE.md)** - Complete reference of all available commands and features
+- **[test-client.ts](./test-client.ts)** - Example client for testing WebSocket communication
+
 ## Project Structure
 
 - `src/talk_to_figma_mcp/` - TypeScript MCP server for Figma integration
@@ -31,6 +37,14 @@ bun socket
 ```
 
 4. **NEW** Install Figma plugin from [Figma community page](https://www.figma.com/community/plugin/1485687494525374295/cursor-talk-to-figma-mcp-plugin) or [install locally](#figma-plugin)
+
+5. **Test it!** Run the test client to send commands to Figma:
+
+```bash
+npm run test:client
+```
+
+See [QUICKSTART.md](./QUICKSTART.md) for detailed instructions.
 
 ## Quick Video Tutorial
 
